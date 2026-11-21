@@ -367,3 +367,39 @@ img[data-src*='/web_image/covers/'] {
 #recent-posts .recent-post-item:hover .post_cover img[data-src*='/web_image/covers/'] {
   transform: scale(1);
 }
+#recent-posts .home-rank {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  margin-inline-end: 0.6em;
+  padding: 0.13em 0.55em;
+  border-radius: 0.35em;
+  vertical-align: 0.12em;
+  white-space: nowrap;
+  font-size: 0.65em;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.home-rank-pinned {
+  color: #20547a;
+  background: #e2eff8;
+}
+.home-rank-popular {
+  color: #8e380e;
+  background: #ffead7;
+}
+[data-theme='dark'] .home-rank-pinned {
+  color: #c1e4ff;
+  background: #243f54;
+}
+[data-theme='dark'] .home-rank-popular {
+  color: #ffd5af;
+  background: #513524;
+}
+.home-reads {
+  margin-inline-start: 0.7em;
+  white-space: nowrap;
+}
+.home-reads i {
+  margin-inline-end: 0.3em;
+}
