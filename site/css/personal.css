@@ -388,6 +388,10 @@ img[data-src*='/web_image/covers/'] {
   color: #8e380e;
   background: #ffead7;
 }
+.home-rank-recent {
+  color: #146447;
+  background: #def5e9;
+}
 [data-theme='dark'] .home-rank-pinned {
   color: #c1e4ff;
   background: #243f54;
@@ -395,6 +399,10 @@ img[data-src*='/web_image/covers/'] {
 [data-theme='dark'] .home-rank-popular {
   color: #ffd5af;
   background: #513524;
+}
+[data-theme='dark'] .home-rank-recent {
+  color: #b4efd0;
+  background: #1b4434;
 }
 .home-reads {
   margin-inline-start: 0.7em;
